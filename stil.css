@@ -1,0 +1,52 @@
+:root {
+  --ton: 39;
+  --ana: hsl(var(--ton) 60% 35%);
+  --ana-acik: hsl(var(--ton) 60% 94%);
+  --arka: #fffdf9;
+  --metin: #2b2b2b;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--arka);
+  color: var(--metin);
+  line-height: 1.5;
+}
+
+header, main, footer {
+  padding: 1rem 1.5rem;
+}
+
+header {
+  background: var(--ana-acik);
+  border-bottom: 3px solid var(--ana);
+}
+
+h1, h2 {
+  color: var(--ana);
+}
+
+a {
+  color: var(--ana);
+}
+
+nav a {
+  margin-right: 1rem;
+  font-weight: bold;
+}
+
+button {
+  background: var(--ana);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+footer {
+  border-top: 1px solid var(--ana);
+  color: var(--ana);
+}
