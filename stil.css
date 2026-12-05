@@ -75,3 +75,16 @@ footer {
 #ilanlar p {
   margin: 0.25rem 0;
 }
+
+.suzgec {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.suzgec select, .suzgec input {
+  padding: 0.4rem;
+  font-size: 1rem;
+}
