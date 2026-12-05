@@ -50,3 +50,28 @@ footer {
   border-top: 1px solid var(--ana);
   color: var(--ana);
 }
+
+#ilanlar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+#ilanlar li {
+  background: white;
+  border: 1px solid var(--ana);
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+#ilanlar h3 {
+  margin: 0 0 0.5rem;
+  color: var(--ana);
+}
+
+#ilanlar p {
+  margin: 0.25rem 0;
+}
