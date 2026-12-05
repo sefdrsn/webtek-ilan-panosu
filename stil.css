@@ -88,3 +88,13 @@ footer {
   padding: 0.4rem;
   font-size: 1rem;
 }
+
+#ilanlar .basvur {
+  margin-top: 0.75rem;
+}
+
+#liste-sayisi {
+  font-size: 1rem;
+  font-weight: normal;
+  color: var(--metin);
+}
